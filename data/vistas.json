@@ -3754,5 +3754,41 @@
     "estado": "publicada",
     "cuando": "2026-12-18T12:59:31",
     "post": "17901695115420948"
+  },
+  "131119696": {
+    "id": "131119696",
+    "titulo": "Médico/a Especialista en Oncología - Hospital Universitario Quirónsalud Pozuelo",
+    "empresa": "Quirónsalud",
+    "localidad": "Pozuelo de Alarcón",
+    "provincia": "Madrid",
+    "fecha": "2026-12-18",
+    "url": "https://empleo-grupoquironsalud.talentclue.com/es/node/131119696/4590",
+    "estado": "publicada",
+    "cuando": "2026-12-20T12:35:46",
+    "post": "18138967714866707"
+  },
+  "131177079": {
+    "id": "131177079",
+    "titulo": "Farmacéutico/a FIR- Hospital Universitario Quirónsalud Pozuelo",
+    "empresa": "Quirónsalud",
+    "localidad": "Pozuelo de Alarcón",
+    "provincia": "Madrid",
+    "fecha": "2026-12-18",
+    "url": "https://empleo-grupoquironsalud.talentclue.com/es/node/131177079/4590",
+    "estado": "publicada",
+    "cuando": "2026-12-20T12:35:46",
+    "post": "18138967714866707"
+  },
+  "131176609": {
+    "id": "131176609",
+    "titulo": "Auxiliar administrativo/a Consultas Externas- Hospital Universitario La Luz",
+    "empresa": "Quirónsalud",
+    "localidad": "Madrid",
+    "provincia": "",
+    "fecha": "2026-12-18",
+    "url": "https://empleo-grupoquironsalud.talentclue.com/es/node/131176609/4590",
+    "estado": "publicada",
+    "cuando": "2026-12-20T12:35:46",
+    "post": "18138967714866707"
   }
 }
